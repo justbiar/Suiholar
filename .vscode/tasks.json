@@ -1,0 +1,27 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Build Move Contracts",
+			"type": "shell",
+			"command": "sui move build",
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Start Frontend Dev Server",
+			"type": "shell",
+			"command": "npm start",
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Test Move Contracts",
+			"type": "shell",
+			"command": "cd move && sui move test",
+			"problemMatcher": [],
+			"group": "test"
+		}
+	]
+}
