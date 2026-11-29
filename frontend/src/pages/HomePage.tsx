@@ -13,7 +13,7 @@ const HomePage: React.FC = () => {
         <div className="container mx-auto px-6 py-20">
           <div className="text-center mb-16">
             <div className="inline-flex items-center bg-indigo-100 rounded-full px-4 py-2 mb-8">
-              <span className="text-indigo-600 text-sm font-medium">🚀 Sui Blockchain Üzerinde Akademik Platform</span>
+              <span className="text-indigo-600 text-sm font-medium"> Sui Blockchain Üzerinde Akademik Platform</span>
             </div>
             
             <h1 className="text-6xl md:text-7xl font-bold mb-8">
@@ -51,16 +51,7 @@ const HomePage: React.FC = () => {
             {/* Stats */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-20 max-w-4xl mx-auto">
               <div className="text-center">
-                <div className="text-3xl font-bold text-indigo-600 mb-2">100+</div>
-                <div className="text-gray-600">Akademik Proje</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-indigo-600 mb-2">50+</div>
-                <div className="text-gray-600">Araştırmacı</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-indigo-600 mb-2">10K+</div>
-                <div className="text-gray-600">$ARF Token</div>
+              
               </div>
             </div>
           </div>
